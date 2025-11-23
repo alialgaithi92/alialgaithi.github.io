@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Al Ghaithi - Academic Portfolio</title>
+    <meta name="description" content="Dr. Ali Al-Ghaithi - Leading TESOL & AI Education Researcher in Oman & GCC. 35+ Scopus publications on ChatGPT, AI chatbots, digital storytelling, and technology-enhanced English language teaching for EFL learners in Gulf countries.">
+    <meta name="keywords" content="TESOL Oman, AI Education GCC, ChatGPT English Teaching, AI Chatbots Language Learning, Computer-Assisted Language Learning Middle East, EFL Research Gulf Countries, Technology Enhanced Learning Oman, Digital Storytelling ESL, AI Language Teaching Tools, English Education Technology, Applied Linguistics Oman, Sohar University Research, INTI University Malaysia, Educational Technology GCC, AI-Enhanced TESOL, WhatsApp Bot Learning, Vocabulary Acquisition AI, Grammar Learning ChatGPT, Writing Skills Technology, Omani EFL Learners, Gulf Education Research">
+    <meta name="author" content="Dr. Ali Mohmmad Ali Al-Ghaithi">
+    <meta name="geo.region" content="OM">
+    <meta name="geo.placename" content="Sohar, Oman">
+    <meta name="geo.position" content="24.3619;56.7515">
+    <meta name="ICBM" content="24.3619, 56.7515">
+    <meta property="og:title" content="Dr. Ali Al-Ghaithi - AI & TESOL Research Expert | Oman & GCC Education Technology">
+    <meta property="og:description" content="Leading researcher in AI-enhanced English language teaching across Oman and GCC countries. 35+ Scopus publications on ChatGPT, AI chatbots, and educational technology for EFL learners.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_OM">
+    <meta property="og:site_name" content="Dr. Ali Al-Ghaithi - Academic Portfolio">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dr. Ali Al-Ghaithi - AI & TESOL Research | Oman & GCC">
+    <meta name="twitter:description" content="Expert in AI-enhanced English teaching, ChatGPT applications, and educational technology for GCC EFL learners. 35+ peer-reviewed publications.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://yourwebsite.com/">
+    <style>
+        :root {
+            --color-primary: #3b82f6;
+            --color-secondary: #60a5fa;
+            --color-accent: #0ea5e9;
+            --color-gradient-start: #e0f2fe;
+            --color-gradient-end: #bfdbfe;
+            --color-bg: #fafafa;
+            --color-surface: #ffffff;
+            --color-text: #1e293b;
+            --color-text-secondary: #64748b;
+            --color-border: #e2e8f0;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+            --shadow-md: 0 4px 6px rgba(0,0,0,0.07);
+            --shadow-lg: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --color-primary: #60a5fa;
+                --color-secondary: #93c5fd;
+                --color-accent: #38bdf8;
+                --color-gradient-start: #1e3a8a;
+                --color-gradient-end: #0c4a6e;
+                --color-bg: #0f172a;
+                --color-surface: #1e293b;
+                --color-text: #f1f5f9;
+                --color-text-secondary: #94a3b8;
+                --color-border: #334155;
+            }
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: var(--color-bg);
+            color: var(--color-text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--color-gradient-start) 0%, var(--color-gradient-end) 100%);
+            color: #1e293b;
+            padding: 100px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            animation: fadeInUp 0.8s ease-out;
+            background: linear-gradient(to right, #1e40af, #0284c7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            color: #0c4a6e;
+            animation: fadeInUp 0.8s ease-out 0.2s backwards;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+
+        .hero .bio {
+            font-size: 1.15rem;
+            line-height: 1.9;
+            color: #334155;
+            max-width: 800px;
+            margin: 0 auto;
+            animation: fadeInUp 0.8s ease-out 0.4s backwards;
+            padding: 0 20px;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        /* Section Headers */
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin-bottom: 10px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--color-accent);
+            border-radius: 2px;
+        }
+
+        .section-header p {
+            color: var(--color-text-secondary);
+            font-size: 1.1rem;
+            margin-top: 20px;
+        }
+
+        /* Year Tabs */
+        .year-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .year-tab {
+            padding: 12px 28px;
+            min-height: 44px;
+            min-width: 44px;
+            background: var(--color-surface);
+            border: 2px solid var(--color-border);
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            font-size: 1rem;
+            color: var(--color-text);
+        }
+
+        .year-tab:hover {
+            border-color: var(--color-secondary);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .year-tab.active {
+            background: var(--color-secondary);
+            color: white;
+            border-color: var(--color-secondary);
+            box-shadow: var(--shadow-md);
+        }
+
+        .year-tab:focus-visible,
+        .publication-card:focus-visible,
+        .contact-card:focus-visible {
+            outline: 3px solid var(--color-primary);
+            outline-offset: 2px;
+        }
+
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--color-primary);
+            color: white;
+            padding: 8px 16px;
+            text-decoration: none;
+            border-radius: 0 0 4px 0;
+            z-index: 100;
+        }
+
+        .skip-link:focus {
+            top: 0;
+        }
+
+        /* Publications Grid */
+        .publications-container {
+            position: relative;
+            min-height: 400px;
+        }
+
+        .year-content {
+            display: none;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        .year-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .publication-card {
+            background: var(--color-surface);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+            border-left: 4px solid transparent;
+            cursor: pointer;
+        }
+
+        .publication-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateX(8px);
+            border-left-color: var(--color-accent);
+        }
+
+        .publication-number {
+            display: inline-block;
+            background: var(--color-accent);
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 32px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin-right: 12px;
+        }
+
+        .publication-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: var(--color-secondary);
+            margin-bottom: 12px;
+            display: inline;
+            transition: color 0.3s ease;
+        }
+
+        .publication-card:hover .publication-title {
+            color: var(--color-primary);
+            text-decoration: underline;
+        }
+
+        .publication-authors {
+            color: var(--color-text-secondary);
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+            font-style: italic;
+        }
+
+        .publication-journal {
+            color: var(--color-text);
+            font-weight: 500;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+
+        .publication-meta {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 12px;
+        }
+
+        .meta-badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 6px 12px;
+            background: var(--color-bg);
+            border-radius: 6px;
+            font-size: 0.85rem;
+            color: var(--color-text-secondary);
+            font-weight: 500;
+        }
+
+        .meta-badge svg {
+            margin-right: 6px;
+        }
+
+        /* Stats Section */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .stat-card {
+            background: var(--color-surface);
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: var(--shadow-md);
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            color: var(--color-text-secondary);
+            font-size: 1rem;
+            font-weight: 500;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: var(--color-surface);
+            padding: 60px 20px;
+            margin-top: 60px;
+        }
+
+        .contact-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .contact-card {
+            background: var(--color-bg);
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: var(--color-text);
+            border: 2px solid var(--color-border);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--color-secondary);
+        }
+
+        .contact-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--color-secondary);
+        }
+
+        .contact-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 8px;
+            color: var(--color-primary);
+        }
+
+        .contact-card p {
+            color: var(--color-text-secondary);
+            font-size: 0.95rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--color-primary);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .section-header h2 {
+                font-size: 2rem;
+            }
+
+            .year-tabs {
+                gap: 8px;
+            }
+
+            .year-tab {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+
+            .publication-card {
+                padding: 20px;
+            }
+
+            .publication-title {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Hero Section -->
+    <section class="hero" role="banner">
+        <div class="hero-content">
+            <h1>Ali Mohmmad Ali Al-Ghaithi, PhD</h1>
+            <p class="subtitle">English Lecturer &amp; Research Fellow | TESOL &amp; AI-Enhanced Language Learning</p>
+            <p class="bio">
+                Leading TESOL researcher and educator specializing in AI-enhanced language learning across Oman and GCC countries. PhD candidate in Applied Linguistics at Public University of Navarre, Spain | English Lecturer at Sohar University, Oman | Research Fellow at INTI International University, Malaysia. With 35+ publications in Q1-Q3 Scopus-indexed journals, my research pioneers the integration of ChatGPT, AI chatbots, WhatsApp bots, and digital storytelling for English language teaching. Expertise in vocabulary acquisition, grammar learning, writing enhancement, and self-directed learning through educational technology for EFL learners in Gulf countries and beyond.
+            </p>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <div class="container">
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">35+</div>
+                <div class="stat-label">Scopus Publications</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">PhD</div>
+                <div class="stat-label">Applied Linguistics</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">2025</div>
+                <div class="stat-label">Research Fellow</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">Q1-Q3</div>
+                <div class="stat-label">Journal Rankings</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Publications Section -->
+    <main id="main-content" role="main">
+    <section class="container">
+        <div class="section-header">
+            <h2>Research Publications</h2>
+            <p>Peer-reviewed scholarly articles indexed in Scopus and Web of Science</p>
+        </div>
+
+        <div class="year-tabs" role="tablist" aria-label="Publications by year">
+            <button role="tab" aria-selected="true" aria-controls="year-2025" class="year-tab active" onclick="showYear(2025, event)">2025 (12)</button>
+            <button role="tab" aria-selected="false" aria-controls="year-2024" class="year-tab" onclick="showYear(2024, event)">2024 (9)</button>
+            <button role="tab" aria-selected="false" aria-controls="year-2023" class="year-tab" onclick="showYear(2023, event)">2023 (5)</button>
+            <button role="tab" aria-selected="false" aria-controls="year-2022" class="year-tab" onclick="showYear(2022, event)">2022 (2)</button>
+        </div>
+
+        <div class="publications-container">
+            <!-- 2025 Publications -->
+            <div class="year-content active" id="year-2025">
+                <div class="publication-card" onclick="window.open('https://doi.org/10.24815/siele.v12i1.39458', '_blank')">
+                    <span class="publication-number">1</span>
+                    <span class="publication-title">The Impact of Traditional and Holistic Flipped Classrooms on Undergraduate Students' Academic Writing and Autonomy</span>
+                    <div class="publication-authors">Behforouz, B., &amp; Al Ghaithi, A.</div>
+                    <div class="publication-journal">Studies in English Language and Education</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.24815/siele.v12i1.39458</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.17323/jle.2025.17642', '_blank')">
+                    <span class="publication-number">2</span>
+                    <span class="publication-title">Boosting Punctuation Proficiency: The Power of an Interactive Chatbot for EFL Learners</span>
+                    <div class="publication-authors">Al Ghaithi, A. &amp; Behforouz, B.</div>
+                    <div class="publication-journal">Journal of Language and Education</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.17323/jle.2025.17642</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.3991/ijim.v19i02.50531', '_blank')">
+                    <span class="publication-number">3</span>
+                    <span class="publication-title">Enhancing Learners' Spelling Skills with an Interactive Chatbot Facilitator</span>
+                    <div class="publication-authors">Al Ghaithi, A., Behforouz, B., &amp; Isyaku</div>
+                    <div class="publication-journal">International Journal of Interactive Mobile Technologies</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.3991/ijim.v19i02.50531</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.34105/j.kmel.2025.17.009', '_blank')">
+                    <span class="publication-number">4</span>
+                    <span class="publication-title">Effects of Interaction with AI-Assisted Writing Evaluation on EFL Students' Writing Performance</span>
+                    <div class="publication-authors">Al Ghaithi, A. &amp; Behforouz, B.</div>
+                    <div class="publication-journal">Knowledge Management &amp; E-Learning: An International Journal</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.34105/j.kmel.2025.17.009</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.26803/ijlter.24.7.1', '_blank')">
+                    <span class="publication-number">5</span>
+                    <span class="publication-title">Revolutionizing Vocabulary Acquisition through AI Chatbots</span>
+                    <div class="publication-authors">Behforouz, B., Al Ghaithi, A., &amp; Al Balushi, Z.</div>
+                    <div class="publication-journal">International Journal of Learning, Teaching and Educational Research</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.26803/ijlter.24.7.1</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.18785/jetde.1803.08', '_blank')">
+                    <span class="publication-number">6</span>
+                    <span class="publication-title">Enhancing EFL Learners' Vocabulary Acquisition Through Digital Storytelling: Effects on Breadth and Depth</span>
+                    <div class="publication-authors">Behforouz, B., &amp; Al Ghaithi, A.</div>
+                    <div class="publication-journal">Journal of Educational Technology Development and Exchange</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.18785/jetde.1803.08</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.22363/2521-442X-2025-9-3-10-21', '_blank')">
+                    <span class="publication-number">7</span>
+                    <span class="publication-title">AI Meets Education: How ChatGPT Transforms Reading Skills in Omani EFL Learners</span>
+                    <div class="publication-authors">Behforouz, B., &amp; Al Ghaithi, A.</div>
+                    <div class="publication-journal">Training, Language and Culture</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.22363/2521-442X-2025-9-3-10-21</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://orcid.org/0000-0002-0078-2757', '_blank')">
+                    <span class="publication-number">8</span>
+                    <span class="publication-title">AI as a Language Learning Facilitator: Examining Vocabulary and Self-Regulation in EFL Learners</span>
+                    <div class="publication-authors">Behforouz, B., &amp; Al Ghaithi, A.</div>
+                    <div class="publication-journal">SiSAL Journal</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 ORCID: 0000-0002-0078-2757</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.1016/j.caeo.2025.100302', '_blank')">
+                    <span class="publication-number">9</span>
+                    <span class="publication-title">Grammar and Engagement in Focus: Evaluating Gemini AI's Impact on an Educational Environment</span>
+                    <div class="publication-authors">Ng, M. L., Behforouz, B., &amp; Al Ghaithi, A.</div>
+                    <div class="publication-journal">Computers and Education Open</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.1016/j.caeo.2025.100302</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.29140/ajal.v8n5.102757', '_blank')">
+                    <span class="publication-number">10</span>
+                    <span class="publication-title">The Effect of Digital Storytelling on Learners' Receptive and Productive Vocabulary Knowledge</span>
+                    <div class="publication-authors">Al Ghaithi, A. &amp; Behforouz, B.</div>
+                    <div class="publication-journal">Australian Journal of Applied Linguistics</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.29140/ajal.v8n5.102757</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.29140/tltl.v7n4.103077', '_blank')">
+                    <span class="publication-number">11</span>
+                    <span class="publication-title">Visual Language Learning: Exploring the Effects of Artificial Intelligence-Generated Animations on Vocabulary and Motivational Growth</span>
+                    <div class="publication-authors">Behforouz, B., &amp; Al Ghaithi, A.</div>
+                    <div class="publication-journal">Technology in Language Teaching &amp; Learning</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.29140/tltl.v7n4.103077</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.3991/ijim.v19i22.57447', '_blank')">
+                    <span class="publication-number">12</span>
+                    <span class="publication-title">Mobile Interaction Meets AI Tutoring: Using ChatGPT 4o to Boost Speaking Skills in EFL Classrooms</span>
+                    <div class="publication-authors">Behforouz, B., Al Maqbali, A., Al Ghaithi, A., &amp; Poorghorban, A.</div>
+                    <div class="publication-journal">International Journal of Interactive Mobile Technologies</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.3991/ijim.v19i22.57447</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2024 Publications -->
+            <div class="year-content" id="year-2024">
+                <div class="publication-card" onclick="window.open('https://doi.org/10.26803/ijlter.23.8.19', '_blank')">
+                    <span class="publication-number">1</span>
+                    <span class="publication-title">Effect of EditGPT on the Learners Autonomy and Learning Anxiety</span>
+                    <div class="publication-authors">Jubier, M., Al-Rawe, M., &amp; Algaithi, A.</div>
+                    <div class="publication-journal">International Journal of Learning, Teaching and Educational Research</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.26803/ijlter.23.8.19</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.37237/150302', '_blank')">
+                    <span class="publication-number">2</span>
+                    <span class="publication-title">The Impact of Using Interactive Chatbots on Self-Directed Learning</span>
+                    <div class="publication-authors">Behforouz, B., &amp; Al Ghaithi, A.</div>
+                    <div class="publication-journal">SiSAL Journal - Studies in Self-Access Learning</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.37237/150302</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.3991/ijep.v14i4.48461', '_blank')">
+                    <span class="publication-number">3</span>
+                    <span class="publication-title">Investigating the Effect of an Interactive Educational Chatbot on Reading Comprehension Skills</span>
+                    <div class="publication-authors">Behforouz, B., &amp; Al Ghaithi, A.</div>
+                    <div class="publication-journal">International Journal of Engineering Pedagogy</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.3991/ijep.v14i4.48461</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.33736/ils.5854.2024', '_blank')">
+                    <span class="publication-number">4</span>
+                    <span class="publication-title">The Cognitive Components of Anxiety During Speaking Tests Among Omani Learners</span>
+                    <div class="publication-authors">Al Ghaithi, A. &amp; Behforouz, B.</div>
+                    <div class="publication-journal">Issues in Language Studies</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.33736/ils.5854.2024</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.17718/tojde.1297285', '_blank')">
+                    <span class="publication-number">5</span>
+                    <span class="publication-title">The Effect of Using WhatsApp Bot on English Vocabulary Learning</span>
+                    <div class="publication-authors">Al Algaithi, A., Behforouz, B., &amp; Isyaku, H.</div>
+                    <div class="publication-journal">Turkish Online Journal of Distance Education</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.17718/tojde.1297285</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.3991/ijim.v18i02.44327', '_blank')">
+                    <span class="publication-number">6</span>
+                    <span class="publication-title">The Effectiveness of an Interactive WhatsApp Bot on Listening Skills</span>
+                    <div class="publication-authors">Behforouz, B., &amp; Al Ghaithi, A.</div>
+                    <div class="publication-journal">International Journal of Interactive Mobile Technologies</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.3991/ijim.v18i02.44327</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.22521/edupij.2024.134.2', '_blank')">
+                    <span class="publication-number">7</span>
+                    <span class="publication-title">Grammar Gains: Transforming EFL Learning with ChatGPT</span>
+                    <div class="publication-authors">Behforouz, B., &amp; Al Ghaithi, A.</div>
+                    <div class="publication-journal">Educational Process: International Journal</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.22521/edupij.2024.134.2</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://rudn.tlcjournal.org/archive/8(3)/8(3)-06.pdf', '_blank')">
+                    <span class="publication-number">8</span>
+                    <span class="publication-title">Unblocking Fluency: The Power of Pairwork, Group Discussion, and Presentation in Boosting Speaking Skills</span>
+                    <div class="publication-authors">Behforouz, B., &amp; Al Ghaithi, A.</div>
+                    <div class="publication-journal">Training, Language and Culture</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 PDF Available</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.9743/JEO.2024.21.4.12', '_blank')">
+                    <span class="publication-number">9</span>
+                    <span class="publication-title">The Use of an Interactive ChatBot in Grammar Learning</span>
+                    <div class="publication-authors">Al Ghaithi, A. &amp; Behforouz, B.</div>
+                    <div class="publication-journal">Journal of Educators Online</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.9743/JEO.2024.21.4.12</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2023 Publications -->
+            <div class="year-content" id="year-2023">
+                <div class="publication-card" onclick="window.open('https://doi.org/10.37237/140402', '_blank')">
+                    <span class="publication-number">1</span>
+                    <span class="publication-title">Exploring the Effects of Digital Storytelling in Omani Students' Self-Directed Learning, Motivation, and Vocabulary Improvements</span>
+                    <div class="publication-authors">Al Ghaithi, A. &amp; Behforouz, B.</div>
+                    <div class="publication-journal">Studies in Self-Access Learning Journal</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.37237/140402</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.32038/ltrq.2023.34.03', '_blank')">
+                    <span class="publication-number">2</span>
+                    <span class="publication-title">EFL Low-Achieving Learners and Effectiveness of Remedial Instruction</span>
+                    <div class="publication-authors">Al Ghaithi, A. &amp; Behforouz, B.</div>
+                    <div class="publication-journal">Language Teaching Research Quarterly</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.32038/ltrq.2023.34.03</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.32038/ltrq.2023.34.05', '_blank')">
+                    <span class="publication-number">3</span>
+                    <span class="publication-title">Enhancing Blended Learning Quality: Perspectives of Omani University Students During and Beyond the COVID-19 Pandemic</span>
+                    <div class="publication-authors">Al-Amrani, S. N., &amp; Al-Ghaithi, A.</div>
+                    <div class="publication-journal">Language Teaching Research Quarterly</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.32038/ltrq.2023.34.05</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.26803/ijlter.22.3.9', '_blank')">
+                    <span class="publication-number">4</span>
+                    <span class="publication-title">Lecturers' Perceptions of Action Research and Current Challenges</span>
+                    <div class="publication-authors">Behforouz, B., Al Ghaithi, A., &amp; Al Weshahi, S.</div>
+                    <div class="publication-journal">International Journal of Learning, Teaching and Educational Research</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.26803/ijlter.22.3.9</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.17718/tojde.1025572', '_blank')">
+                    <span class="publication-number">5</span>
+                    <span class="publication-title">The Effect of Corrective Feedback via a Computerized Course on Omani EFL Learners' Writing Performance</span>
+                    <div class="publication-authors">Al Ghaithi, A. &amp; Behforouz, B.</div>
+                    <div class="publication-journal">Turkish Online Journal of Distance Education</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.17718/tojde.1025572</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2022 Publications -->
+            <div class="year-content" id="year-2022">
+                <div class="publication-card" onclick="window.open('https://dx.doi.org/10.24093/awej/vol13no1.18', '_blank')">
+                    <span class="publication-number">1</span>
+                    <span class="publication-title">Omani EFL Learners' Vocabulary Learning Strategies</span>
+                    <div class="publication-authors">Behforouz, B., &amp; Al Ghaithi, A.</div>
+                    <div class="publication-journal">Arab World English Journal</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Web of Science</span>
+                        <span class="meta-badge">🔗 DOI: 10.24093/awej/vol13no1.18</span>
+                    </div>
+                </div>
+
+                <div class="publication-card" onclick="window.open('https://doi.org/10.53761/1.18.4.13', '_blank')">
+                    <span class="publication-number">2</span>
+                    <span class="publication-title">Omani EFL Learner Perceptions and Motivation Toward Online Learning</span>
+                    <div class="publication-authors">Behforouz, B., Al Gaithi, A., &amp; Fekri, N.</div>
+                    <div class="publication-journal">Journal of University Teaching and Learning Practice</div>
+                    <div class="publication-meta">
+                        <span class="meta-badge">📊 Scopus</span>
+                        <span class="meta-badge">🔗 DOI: 10.53761/1.18.4.13</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Academic Profiles &amp; Contact</h2>
+                <p>Connect with me on academic platforms and social networks</p>
+            </div>
+
+            <div class="contact-links">
+                <a href="https://www.researchgate.net/profile/Ali-Al-Gaithi?ev=hdr_xprf" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <div class="contact-icon" role="img" aria-label="Research microscope icon">🔬</div>
+                    <h3>ResearchGate</h3>
+                    <p>View publications and research activities</p>
+                </a>
+
+                <a href="https://scholar.google.com/citations?user=YOUR_ID" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <div class="contact-icon" role="img" aria-label="Graduation cap icon">🎓</div>
+                    <h3>Google Scholar</h3>
+                    <p>Citation metrics and academic profile</p>
+                </a>
+
+                <a href="https://orcid.org/0000-0002-0078-2757" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <div class="contact-icon" role="img" aria-label="ID card icon">🆔</div>
+                    <h3>ORCID</h3>
+                    <p>0000-0002-0078-2757</p>
+                </a>
+
+                <a href="mailto:Alialgaithi92@gmail.com" class="contact-card">
+                    <div class="contact-icon" role="img" aria-label="Email envelope icon">✉️</div>
+                    <h3>Email</h3>
+                    <p>Alialgaithi92@gmail.com</p>
+                </a>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <p>&copy; 2025 Dr. Al Ghaithi, A. | TESOL &amp; AI-Enhanced Language Learning Research</p>
+        <p style="margin-top: 10px; font-size: 0.9rem; opacity: 0.8;">All publications indexed in Scopus and Web of Science</p>
+    </footer>
+
+    <script>
+        function showYear(year, event) {
+            try {
+                // Remove active class and aria-selected from all tabs
+                document.querySelectorAll('.year-tab').forEach(tab => {
+                    tab.classList.remove('active');
+                    tab.setAttribute('aria-selected', 'false');
+                });
+                
+                // Remove active class from all contents
+                document.querySelectorAll('.year-content').forEach(content => content.classList.remove('active'));
+
+                // Add active class and aria-selected to clicked tab
+                event.target.classList.add('active');
+                event.target.setAttribute('aria-selected', 'true');
+                
+                // Show corresponding content
+                document.getElementById('year-' + year).classList.add('active');
+
+                // Smooth scroll to publications
+                document.querySelector('.publications-container').scrollIntoView({ 
+                    behavior: 'smooth', 
+                    block: 'nearest' 
+                });
+            } catch (error) {
+                console.error('Error switching year tab:', error);
+            }
+        }
+
+        // Add smooth scroll behavior
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all publication cards
+        document.querySelectorAll('.publication-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
+
